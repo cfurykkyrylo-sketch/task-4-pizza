@@ -1,0 +1,15 @@
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\bin\Debug\net10.0\task 4 pizza.exe
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\bin\Debug\net10.0\task 4 pizza.deps.json
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\bin\Debug\net10.0\task 4 pizza.runtimeconfig.json
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\bin\Debug\net10.0\task 4 pizza.dll
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\bin\Debug\net10.0\task 4 pizza.pdb
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.AssemblyInfoInputs.cache
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.AssemblyInfo.cs
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.csproj.CoreCompileInputs.cache
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.sourcelink.json
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.dll
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\refint\task 4 pizza.dll
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.pdb
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\task 4 pizza.genruntimeconfig.cache
+C:\Users\kiril\OneDrive\Робочий стіл\task 4 pizza\obj\Debug\net10.0\ref\task 4 pizza.dll
